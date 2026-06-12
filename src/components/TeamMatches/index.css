@@ -1,0 +1,80 @@
+/* Write your CSS here */
+.team-matches-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.RCB {
+  background-image: linear-gradient(to bottom, #a4261d, #0f172a);
+}
+.KKR {
+  background-image: linear-gradient(to bottom, #5755a7, #0f172a);
+}
+.KXP {
+  background-image: linear-gradient(to bottom, #d91c1f, #0f172a);
+}
+.CSK {
+  background-image: linear-gradient(to bottom, #f7db00, #0f172a);
+}
+.RR {
+  background-image: linear-gradient(to bottom, #da237b, #0f172a);
+}
+.MI {
+  background-image: linear-gradient(to bottom, #13418b, #0f172a);
+}
+.SH {
+  background-image: linear-gradient(to bottom, #f26d22, #0f172a);
+}
+.DC {
+  background-image: linear-gradient(to bottom, #4f5db0, #0f172a);
+}
+
+.responsive-container {
+  width: 90%;
+  max-width: 1100px;
+}
+
+.team-banner {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.recent-matches-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0;
+  list-style-type: none;
+}
+.statistics-chart-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.back-button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.back-button {
+  background-color: #ffffff;
+  color: #1e293b;
+  font-family: 'Bree Serif';
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 24px;
+  cursor: pointer;
+  outline: none;
+}
